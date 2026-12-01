@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="지금 진행 중인 할인 이벤트와 추천 상품을 만나보세요.">
+  <title>쇼핑몰 | 메인</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* 할인 배너 */
+    .main-banner img {
+      width: 100%;
+    }
+
+    /* 상품 목록 */
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 16px;
+      list-style: none;
+    }
+
+    .product-list a {
+      display: block;
+    }
+
+    .product-list img {
+      width: 100%;
+      aspect-ratio: 10 / 7;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!--  할인 배너: 첫 화면에 바로 보이는 이미지라 lazy 없이 우선 로딩 -->
+    <section class="main-banner" aria-label="할인 이벤트">
+      <a href="/event/sale">
+        <img
+          src="https://picsum.photos/id/1015/1000/700"
+          alt="최대 50% 할인 시즌 세일 이벤트"
+          width="1000"
+          height="700"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </a>
+    </section>
+
+    <!-- 추천 상품: 스크롤해야 보이는 이미지라 lazy 로딩 -->
+    <section aria-label="추천 상품">
+      <ul class="product-list">
+        <li>
+          <a href="/products/1">
+            <img src="https://picsum.photos/id/11/1000/700" alt="추천 상품 1" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/2">
+            <img src="https://picsum.photos/id/12/1000/700" alt="추천 상품 2" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/3">
+            <img src="https://picsum.photos/id/13/1000/700" alt="추천 상품 3" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/4">
+            <img src="https://picsum.photos/id/14/1000/700" alt="추천 상품 4" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/5">
+            <img src="https://picsum.photos/id/15/1000/700" alt="추천 상품 5" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/6">
+            <img src="https://picsum.photos/id/16/1000/700" alt="추천 상품 6" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/7">
+            <img src="https://picsum.photos/id/17/1000/700" alt="추천 상품 7" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/8">
+            <img src="https://picsum.photos/id/18/1000/700" alt="추천 상품 8" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/9">
+            <img src="https://picsum.photos/id/19/1000/700" alt="추천 상품 9" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/10">
+            <img src="https://picsum.photos/id/20/1000/700" alt="추천 상품 10" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/11">
+            <img src="https://picsum.photos/id/21/1000/700" alt="추천 상품 11" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/12">
+            <img src="https://picsum.photos/id/22/1000/700" alt="추천 상품 12" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/13">
+            <img src="https://picsum.photos/id/23/1000/700" alt="추천 상품 13" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+        <li>
+          <a href="/products/14">
+            <img src="https://picsum.photos/id/24/1000/700" alt="추천 상품 14" width="1000" height="700" loading="lazy" decoding="async">
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
+
+<!-- 
+AI를 활용한 검증
+src : 이미지 주소
+alt : 이미지에 대한 명확한 설명(상품명 명확하지 않는다 수정) 
+width, heigth : 설정확인
+loading : 적절하게 들어갔는지 확인
+    - 이미지에 가까워지면(스크롤) 이미지를 다운로드 받기
+
+decoding ,
+fetchpriority = "high" 속성 
+    - 첫 화면 이미지는 제일 먼저 받기 (배너 이미지에 사용)
+-->
