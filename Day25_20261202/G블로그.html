@@ -1,0 +1,91 @@
+<!-- 블로그.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- style 태그 설정 -->
+     <style>
+        img{
+            width: 100px;
+            height: 100px;
+            /* 테두리를 둥글게 만드는 디자인 */
+            border-radius: 100px;
+        }
+        #상품1{
+            /* 화면 배치 배경은 display */
+            display: block;
+            border-radius: 0px;
+            width: 200px;
+            height: 200px;
+        }
+        #담기버튼{
+            width: 200px;
+        }
+        #제품명{
+            width: 210px;
+            font-size: 16px;
+        }
+        #할인선{
+            display: block;
+            font-size: 14px;
+            color: gray;
+            margin-top: 0px;     /* 위 여백 */
+            margin-bottom: 0px;  /* 아래 여백 */
+        }
+        #product{
+            /* 테두리 : 굵기 | 선종류 | 선색상 */
+            border: 2px solid red;
+        }
+        #할인율{
+            color: lightcoral;
+            font-weight: bold;
+            font-size: 15px;
+            margin-right: 10px;
+        }
+        #가격{
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+     </style>
+
+</head>
+<body>
+    <h2>상품 꾸미기</h2>
+    <h3>div 태그</h3>
+    <p>여러 요소를 한 묶음으로 만들고 싶을 때 사용</p>
+    <hr>
+
+    <div id="product">
+        <img id="상품1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJup3BBp2uxveGgiTV_GVR8Eminq4pPbpBEiB9qV69Bg&s=10" alt="국물닭갈비">
+        <button id="담기버튼">🛒담기</button>
+        <p id="제품명">[2개 구매 시 9,900원][올마레]춘천 국물 닭갈비 떡볶이</p>
+        <del id="할인선">14,900원</del>
+        <p> <span id="할인율">33% </span> <span id="가격"> 9,900원</span>  </p>
+    </div>
+    <br>
+    <div id="product">
+    <img id="상품1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJup3BBp2uxveGgiTV_GVR8Eminq4pPbpBEiB9qV69Bg&s=10" alt="국물닭갈비">
+    <button id="담기버튼">🛒담기</button>
+    <p id="제품명">[2개 구매 시 9,900원][올마레]춘천 국물 닭갈비 떡볶이</p>
+    <del id="할인선">14,900원</del>
+    <p> <span id="할인율">33% </span> <span id="가격"> 9,900원</span>  </p>
+    </div>
+    
+    
+    <br><br><br><br>
+    
+    <p> HTML 구조 - 태그</p>
+    <h1>블로그 꾸미기</h1>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfh36DBS2CGVuJH1a5QwYrTIFlcboRTchkf_o-nUS7Iw&s=10" alt="프로필이미지사진">
+    <span>싱싱한참치</span>
+    <h2>믿고 쓰는 보조배터리 팝니다요</h2>
+    <p> 안녕하세요. 싱싱한참치입니다. 잘부탁드립니다.</p>
+
+
+
+</body>
+</html>
