@@ -5,9 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        img{
+            width: 500;
+            height: 400;
+        }
+
+
+    </style>
  </head>
  <body>
-    <h1>🏥코딩병원</h1>
+    <h1 id="처음">🏥코딩병원</h1>
     <p>우리 동네 가정의학 전문 병원＊<strong>예약 시 대기 없이 진료</strong></p>
     <p>📢 공지: <mark>12월 25일(금) 성탄절 휴진</mark>합니다.</p>
     <img src="병원배너.webp" alt="병원배너" width="1000">
@@ -63,14 +71,57 @@
         <option>정형외과</option>
     </select>
     </p>
+    <p>담당 의사
+    <select>
+        <option>김코딩</option>
+        <option>이파이</option>
+        <option>박에이치</option>
+    </select>
+    </p>
+    <p>예약 날짜* <input type="date"></p>
+    <p>예약 시간* <input type="time"></p>
+    <h3>3. 증상</h3>
+    <p>해당하는 증상을 모두 고르세요</p>
+    <ul>
+        <li><input type="checkbox">발열</li>
+        <li><input type="checkbox">기침</li>
+        <li><input type="checkbox">두통</li>
+        <li><input type="checkbox">복통</li>
+        <li><input type="checkbox">관절 통증</li>
+        <li><input type="checkbox">기타</li>
+    </ul>
+    <p>통증 정도</p>
+    <p>0 (안 아픔) <input type="range" min="0" max="10" step="1"> 10 (매우 아픔)</p>
+    <p>증상 시작일 <input type="date"></p>
+    <p>상세 증상 *</p>
+    <textarea rows="5" minlength="10" placeholder="언제부터, 어디가, 어떻게 아픈지 적어주세요. (10자 이상)"></textarea>
+    <p>복용 중인 약 <input type="text" placeholder="없으면 비워두세요"></p>
+    <p>이전 진료 기록 첨부 <input type="file"></p>
+    <h3>4. 알림 및 동의</h3>
+    <p>예약 알림 받을 방법</p>
+    <ul>
+        <li><input type="checkbox">문자</li>
+        <li><input type="checkbox">이메일</li>
+    </ul>
+    <input type="checkbox"> [필수]개인정보 수집 및 이용에 동의합니다.
+    <br>
+    <input type="checkbox"> [선택]건강검진 이벤트 안내를 받겠습니다.
+    <br>
+    <button>예약하기</button>
+    <hr>
+    <h3>🎈오시는 길</h3>
+    <ul>
+        <li>주소 : 서울시 강남구 테헤란로 123 코딩빌딩 3층</li>
+        <li>전화 : <a href="tel:02-1234-5678">02-1234-5678</a></li>
+        <li>이메일 : <a href="mailto:help@codinghospital.com">help@codinghospital.com</li>
+        <li><a href="https://map.naver.com/p/" target="_blank">네이버 지도에서 보기</a></li>
+    </ul>
 
-
-
-
-
-
-
-
+    <a href="#처음">▲ 맨 위로</a>
+    <br>
+    <!-- footer: 페이지 맨 아래 정보를 담는 영역 -->
+    <!-- &copy; 는 화면에 © 로 표시됨 -->
+    <p>&copy; 2026 코딩병원</p>
 
 
  </body>
