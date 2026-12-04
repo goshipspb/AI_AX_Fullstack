@@ -1,0 +1,61 @@
+<!-- 박스모델.html -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        /*  브라우저 마다 똑같은 규칙 초기화 */
+        *{
+            width: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .box{
+            display: inline-block;
+            width: 200px;
+            height: 200px;
+            
+            /* margin: 20px; */
+            padding: 10px;
+            /*  테스트용 테두리 */
+            border: 1px solid greenyellow;
+
+            /* 브라우저마다 패딩과 마진을 계산하는 방법
+                너비를 계산할 때 너비 안에서 패딩과 마진 계산해서 최종 너비리 주어라*/
+        }
+        .pink{
+            background-color: pink;
+        }
+        .blue{
+            background-color: blue;
+        }
+
+
+
+    </style>
+<body>
+    <h1>박스모델</h1>
+    <div class="box pink"> 안에 내용   </div>
+
+
+    <div class="box blue">    </div>
+
+
+    <hr>
+    <br><br><br>
+    
+
+    <h3>위에 처럼 공간을 임의적으로 띄우면 문제가 발생</h3>
+    <p>태그를 놓을 때 구조만 잡기 위해 블록과 인라인만 있었음</p>
+    <span>예전 공간 &nbsp;&nbsp;&nbsp;&nbsp; 띄우기</span> <br> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpRVn-vUhd9rFf2JOJKby9v10FrOWEYi9U2Fhr4HNWmg&s=10" alt="">
+    <p> 브라우저마다 공백 규칙이 달라서 화면이 어긋난다.</p>
+    <p> 브라우저마다 여백을 계산하는 방법이 다르다.</p>
+    <p> 마진 - 보더(테두리) - 패딩 - 컨텐츠 </p>
+    <p> 모든 태그는 4겹의 상자가 있다</p>
+    <p> 안쪽 여백, 바깥쪽 여백 4배수px 단위로 설정한다.</p>
+
+</body>
+</html>
