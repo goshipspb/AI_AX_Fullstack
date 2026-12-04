@@ -1,0 +1,147 @@
+<!-- AI 테스트 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>블로그 게시글 목록 카드</title>
+  <style>
+    /* 5. 전체 게시글을 감싸는 영역 스타일 */
+    .게시글영역 {
+      /* 테두리 두께(2px), 실선(solid), 연한 회색 테두리 적용 */
+      border: 2px solid #dddddd;
+      /* 테두리와 내부 글자 사이의 안쪽 여백 */
+      padding: 20px;
+      /* 카드 최대 너비 지정 (이미지처럼 자연스러운 줄바꿈을 위해 설정) */
+      max-width: 520px;
+      /* 깔끔한 기본 글꼴 적용 */
+      font-family: 'Malgun Gothic', sans-serif;
+    }
+
+    /* 1. 작성자 영역 (프로필 사진 + 작성자명 가로 정렬) */
+    .작성자 {
+      /* 이미지와 글자를 가로로 나란히 배치 */
+      display: flex;
+      /* 이미지와 글자의 세로 높이를 가운데로 맞춤 */
+      align-items: center;
+      /* 프로필 사진과 작성자 이름 사이의 간격 */
+      gap: 10px;
+      /* 아래쪽 글제목과의 여백 */
+      margin-bottom: 12px;
+    }
+
+    /* 작성자 영역 안의 프로필 이미지 스타일 */
+    .작성자 img {
+      /* 가로, 세로 크기를 똑같이 맞춰 정사각형으로 만듦 */
+      width: 36px;
+      height: 36px;
+      /* 모서리를 50% 둥글게 깎아 완벽한 원형으로 만듦 */
+      border-radius: 50%;
+      /* 이미지 비율이 찌그러지지 않고 꽉 차게 자름 */
+      object-fit: cover;
+    }
+
+    /* 작성자 이름 텍스트 스타일 */
+    .작성자 span {
+      font-size: 13px;
+      color: #333333;
+    }
+
+    /* 2. 게시글 제목 스타일 */
+    .글제목 {
+      /* 글씨 굵게 (볼드) */
+      font-weight: bold;
+      /* 폰트 크기 14px */
+      font-size: 14px;
+      /* 글자 색상 검정 */
+      color: #000000;
+      /* 줄 간격 조절 및 아래 미리보기 글과의 여백 */
+      line-height: 1.5;
+      margin: 0 0 8px 0;
+    }
+
+    /* 3. 글 미리보기 내용 스타일 */
+    .미리보기 {
+      /* 제목보다 작은 12px 크기 */
+      font-size: 12px;
+      /* 검정이 아닌 회색 컬러 */
+      color: #666666;
+      /* 줄 간격 조절 및 아래 공감/댓글 영역과의 여백 */
+      line-height: 1.6;
+      margin: 0 0 12px 0;
+    }
+
+    /* 4. 공감 및 댓글 영역 스타일 */
+    .공감댓글 {
+      font-size: 12px;
+      color: #888888;
+    }
+
+    /* 공감 개수 span 태그 오른쪽에 여백을 주어 댓글 개수와 간격 벌리기 */
+    .공감댓글 span:first-child {
+      margin-right: 10px;
+    }
+    .공지{
+            background: lightyellow;
+            border: 2px solid orange;
+    }
+    .추가설정{
+        color: red;
+        font-weight: bold;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- 5. 전체 블록 지정 -->
+  <div class="게시글영역">
+    
+    <!-- 1. 작성자 블록 -->
+    <div class="작성자">
+      <!-- 프로필 사진 (실제 이미지 경로를 src에 넣어주면 됩니다) -->
+      <img src="profile.jpg" alt="작성자 프로필 사진">
+      <!-- 작성자명 -->
+      <span>nami쌤</span>
+    </div>
+
+    <!-- 2. 게시글 제목 블록 -->
+    <h2 class="글제목">
+      2026 평택 크리스마스 케이크 만들기 | 딸기케이크·딸기트리케이크 원데이클래스
+    </h2>
+
+    <!-- 3. 글 미리보기 내용 -->
+    <p class="미리보기">
+      DALKOMON BAKING CLASS CHRISTMAS SPECIAL ONE DAY CLASS 안녕하세요 :) 평택 베이킹 클래스 전문 달콤on베이킹아카데미 입니다. ❄️올해도 가장 설레는 12월, 12월 25일 크리스마스가 다가오고 있어요. 🎄 특별한 날인 만큼 달콤on에서도 단 하루~! 크리스마스 스페셜 원데이클래스 딸기케이크 …
+    </p>
+
+    <!-- 4. 공감, 댓글 영역 -->
+    <div class="공감댓글">
+      <span>공감 22</span>
+      <span>댓글 12</span>
+    </div>
+
+  </div>
+
+<hr>
+  <h1>블로그</h1>
+  <p> 카드(card) 서로 관련있는 정보를 한 덩어리로 묶어보여주는 </p>
+  <ul>
+    <li>카드 전체가 div하나로 묶여 있나?</li>
+    <li>제목, 공감줄, 미리보기 각각 아래로 내려갔나?</li>
+    <li>프롬프트에서 정한 class 이름이 그대로 나왔나?</li>
+    <li>CSS 작성 시 아직 배우지 않은 내용들이 나왔나?</li>
+    <li>CSS에 id, flex, padding, margin이 없나?</li>
+    <li>img에 alt, width, height 설정 되었는지?</li>
+    <li>AI가 정리한 블록/인라인 표가 맞나?</li>
+    <li>각 줄을 내말로 설명할 수 있니?</li>
+  </ul>
+
+  <h2>클래스명 여러개 사용하기</h2>
+  <p class="공지 추가설정">12월 25일은 휴진!</p>
+  <p class="공지">독감 예방 접종 시작!</p>
+
+
+
+</body>
+</html>
